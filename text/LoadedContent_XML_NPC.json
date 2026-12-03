@@ -1,0 +1,1688 @@
+{
+ "JSON/NPCProfiles/HumanNPCProfiles.json": [
+  "수석 요리사 마르코",
+  "승무원",
+  "측량사",
+  "엔지니어",
+  "의무병",
+  "측량사",
+  "엔지니어",
+  "대원"
+ ],
+ "JSON/NPCProfiles/XenoidNPCProfiles.json": [
+  "엘토르",
+  "아이톤",
+  "일라르",
+  "부르"
+ ],
+ "LoadedContent/VanillaContent/Items/AmmoTypes/item_em_rounds.json": [
+  "EM 탄",
+  "추진제는 없지만, 전자기 무기로 가속할 수 있는 재료로 만든 탄환."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenostone/item_xenostone_arms.json": [
+  "제노스톤 팔 갑옷",
+  "위팔을 덮는 제노스톤 보호대."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenostone/item_xenostone_boots.json": [
+  "제노스톤 장화",
+  "종아리와 발을 덮는 제노스톤 장화."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenostone/item_xenostone_gloves.json": [
+  "제노스톤 장갑",
+  "아래팔과 손을 덮는 제노스톤 건틀릿."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenostone/item_xenostone_helmet.json": [
+  "제노스톤 투구",
+  "제노스톤으로 만든 투구."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenostone/item_xenostone_legs.json": [
+  "제노스톤 다리 갑옷",
+  "엉덩이와 허벅지를 덮는 제노스톤 갑옷."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenostone/item_xenostone_torso.json": [
+  "제노스톤 흉갑",
+  "가슴과 배를 덮는 제노스톤 판갑."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenotech/item_xenotech_arms.json": [
+  "제노테크 팔 갑옷",
+  "동력 도관이 박힌 제노테크 팔 판갑."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenotech/item_xenotech_boots.json": [
+  "제노테크 장화",
+  "부드러운 자기 접지력을 갖춘 안정화된 제노테크 장화."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenotech/item_xenotech_gloves.json": [
+  "제노테크 장갑",
+  "정교한 관절의 제노테크 장갑. 외계의 설계인데도 손놀림이 자유롭습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenotech/item_xenotech_helmet.json": [
+  "제노테크 투구",
+  "외계 회로가 엮인 밀폐형 제노테크 투구. 착용하면 나지막이 웅웅거립니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenotech/item_xenotech_legs.json": [
+  "제노테크 다리 갑옷",
+  "도관 격자로 충격을 분산하는 제노테크 다리 판갑."
+ ],
+ "LoadedContent/VanillaContent/Items/Armor/Xenotech/item_xenotech_torso.json": [
+  "제노테크 흉갑",
+  "관절이 있는 제노테크 흉갑. 돌보다 가볍고, 남은 동력으로 살아 있는 듯합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Chemicals/item_lye.json": [
+  "잿물",
+  "부식성 염기 물질."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/Tools/item_clay_bowl.json": [
+  "점토 그릇",
+  "멋진 작은 점토 그릇. 샐러드를 만들 수 있겠네요!"
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/Tools/item_clay_plate.json": [
+  "점토 접시",
+  "귀여운 작은 점토 접시. 무엇이든 올려 둘 수 있겠네요!"
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_batter.json": [
+  "묽은 반죽",
+  "밀가루, 달걀, 지방으로 만든 걸쭉한 액체."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_cornmeal.json": [
+  "옥수숫가루",
+  "거칠게 간 옥수수 가루."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_dough.json": [
+  "반죽",
+  "밀가루, 효모, 쇼트닝을 섞은 말랑하고 걸쭉한 반죽."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_nutmeal.json": [
+  "견과 가루",
+  "견과를 갈아 만든 거친 가루."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_plant_oil.json": [
+  "식물성 기름",
+  "여러 식물에서 기름을 짜내 만든 액체 지방."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_sweet_dough.json": [
+  "단 반죽",
+  "밀가루, 효모, 쇼트닝, 설탕을 섞은 말랑하고 걸쭉한 반죽."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_wheat_flour.json": [
+  "밀가루",
+  "곱게 간 밀. 제빵에 쓰입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Cooking/item_yeast.json": [
+  "효모",
+  "균계에 속하는 단세포 미생물. 빵을 구울 때 발효제로 쓸 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Herbs/item_herb_ipecac.json": [
+  "토근 약초",
+  "이 식물은 토근 약으로 가공할 수 있으며, 먹으면 속을 게워 내게 됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_carbon_fiber_spindle.json": [
+  "탄소 섬유 방추",
+  "실패에 감긴 탄소 섬유. 여러 형태로 짤 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_hatch_valve.json": [
+  "해치 밸브",
+  "파손된 출입 해치에서 사라진 위쪽 손잡이를 대신할 부품."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_loose_clay.json": [
+  "무른 점토",
+  "땅에서 파낸 것으로 보이는 점토. 모닥불이나 통풍로에서 구워 벽돌로 만들 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_meteorite_chunk.json": [
+  "운석 덩어리",
+  "운석에서 떨어져 나온 큰 덩어리. 재료 분쇄기로 뽑아낼 수 있는 여러 물질이 미량 들어 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_meteorite_fragment.json": [
+  "운석 조각",
+  "운석에서 떨어져 나온 작은 조각. 재료 분쇄기로 뽑아낼 수 있는 여러 물질이 미량 들어 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_softwood_board.json": [
+  "연목재 판자",
+  "낯익지만 정체를 알 수 없는 무른 목재 식물에서 얻은 판자."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_softwood_log.json": [
+  "연목재 통나무",
+  "낯익지만 정체를 알 수 없는 무른 목재 식물에서 얻은 통나무."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_softwood_stick.json": [
+  "연목재 막대기",
+  "낯익지만 정체를 알 수 없는 무른 목재 식물에서 얻은 막대기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Materials/item_steel_plate.json": [
+  "강철판",
+  "두드려 평평한 판으로 만든 강철 주괴."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Organic/item_tallow.json": [
+  "수지",
+  "트라이글리세리드 비율이 높은 고기에서 녹여 낸 지방."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_cheeseburger_wrapper.json": [
+  "치즈버거 포장지",
+  "치즈버거를 쌌던 종이 포장지."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_datapad_broken.json": [
+  "망가진 데이터패드",
+  "작동하지 않을 정도로 망가진 데이터패드."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_glass_broken.json": [
+  "깨진 유리",
+  "깨진 유리 조각."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_packing_styrofoam.json": [
+  "스티로폼 포장재",
+  "스티로폼 포장재 덩어리."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_plastic_bottle_empty.json": [
+  "빈 플라스틱 병",
+  "어떤 액체를 담던 작은 플라스틱 병."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_plastic_wrapper.json": [
+  "비닐 포장지",
+  "운송 중에 무언가를 보호하던 작은 비닐 포장지."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_sheet_metal_tin.json": [
+  "주석 판금",
+  "주석 판금 한 조각."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_toilet_paper.json": [
+  "화장지",
+  "판지 원통 심에 단단히 감긴, 목화로 만든 얇고 긴 종이."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_toilet_paper_soiled.json": [
+  "더러워진 화장지",
+  "판지 원통 심에 단단히 감긴, 목화로 만든 얇고 긴 종이. 똥오줌 범벅입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_trash_bag_white.json": [
+  "흰 쓰레기봉투",
+  "잡동사니 쓰레기가 든 봉투. 재료 분쇄기에 넣어 쓸 만한 게 있는지 확인해 보세요."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_wood_plank_broken.json": [
+  "부러진 나무 판자",
+  "망가진 나무 조각. 그 자체로는 쓸모없지만, 재료 분쇄기로 분해하면 쓸 만한 재료가 나올지도 모릅니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_wood_splintered.json": [
+  "쪼개진 나무",
+  "쪼개진 나무 조각."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Trash/item_wooden_pallet_broken.json": [
+  "망가진 나무 팔레트",
+  "망가진 나무 조각. 그 자체로는 쓸모없지만, 재료 분쇄기로 분해하면 쓸 만한 재료가 나올지도 모릅니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Xenite/item_course_strange_material.json": [
+  "거친 근원금속",
+  "기묘한 미지 물질의 중간 크기 거친 덩어리.",
+  "거친 기묘한 물질"
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Xenite/item_granular_strange_material.json": [
+  "알갱이 근원금속",
+  "기묘한 미지 물질의 작은 알갱이.",
+  "알갱이 기묘한 물질"
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Xenite/item_raw_strange_material.json": [
+  "미가공 근원금속",
+  "기묘한 미지 물질의 중간 크기 덩어리.",
+  "미가공 기묘한 물질"
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/Xenite/item_refined_strange_material.json": [
+  "정제 근원금속",
+  "작고 무거운 보라색 미지 물질.",
+  "정제 기묘한 물질"
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_beeswax.json": [
+  "밀랍",
+  "한때 맛있는 꿀이 들어 있던 밀랍 틀."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_blown_hypercapacitor.json": [
+  "터진 초고용량 축전기",
+  "치명적인 산 피해를 입어 이제 쓸모없어진 초고용량 축전기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_carbon_nanotubes.json": [
+  "탄소 나노튜브",
+  "탄소로 만든 나노미터 크기의 관. 탄소 나노튜브는 무게에 비해 엄청나게 튼튼하며, 많은 첨단 기술의 기반입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_chicken_lattice.json": [
+  "닭 주입 데이터 격자",
+  "어째서인지 닭 데이터가 주입된 일종의 홀로그램 격자."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_construction_nails.json": [
+  "건설용 못",
+  "건설에 쓰는 못 한 묶음."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_construction_tape.json": [
+  "건설용 테이프",
+  "보통 건설 구역을 표시할 때 쓰는 특수 건설용 테이프."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_corroded_stabilizer_plate.json": [
+  "부식된 안정판",
+  "산 피해로 심하게 부식된 것으로 보이는 안정판."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_empty_glass.json": [
+  "빈 유리잔",
+  "빈 유리잔."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_energy_capsule.json": [
+  "에너지 캡슐",
+  "에너지를 강한 펄스로 모으는 데 쓰는 장치로 보입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_espresso_mug.json": [
+  "에스프레소 잔",
+  "주로 에스프레소를 담는 작은 잔."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_large_coffee_mug.json": [
+  "큰 커피잔",
+  "큰 커피잔."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_medium_coffee_mug.json": [
+  "중간 커피잔",
+  "중간 크기 커피잔."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_mortar_and_pestle.json": [
+  "절구와 공이",
+  "물건을 으깨는 기본 도구."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_ominous_crystal_green.json": [
+  "불길한 수정",
+  "불길한 에너지를 띤 초록색 수정."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_ominous_crystal_orange.json": [
+  "불길한 수정",
+  "불길한 에너지를 띤 주황색 수정."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_ominous_crystal_purple.json": [
+  "불길한 수정",
+  "불길한 에너지를 띤 보라색 수정."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_ominous_crystal_white.json": [
+  "불길한 수정",
+  "불길한 에너지를 띤 흰 수정."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_ominous_wood.json": [
+  "불길한 나무 목재",
+  "불길한 에너지를 내뿜는 듯한 메마르고 잘 부서지는 나무."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_power_panel.json": [
+  "동력 칸 패널",
+  "동력 칸을 보호하는 데 쓰는 패널. 드라이버로 떼어 낼 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_ruined_beryllium_sphere.json": [
+  "망가진 베릴륨 구체",
+  "치명적인 산 피해를 입어 이제 문진만큼의 쓸모도 없는 베릴륨 구체."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_coffee_mug.json": [
+  "작은 커피잔",
+  "작은 커피잔."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_paint_can.json": [
+  "작은 페인트 통",
+  "페인트를 담기 위한 작은 알루미늄 통."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_specimen_container.json": [
+  "소형 표본 용기",
+  "비어 있는 소형 표본 용기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_specimen_container_egg.json": [
+  "알이 든 소형 표본 용기",
+  "알이 든 소형 표본 용기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_specimen_container_embryo0.json": [
+  "작은 배아가 든 소형 표본 용기",
+  "초기 단계의 닭 배아가 든 소형 표본 용기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_specimen_container_embryo1.json": [
+  "중간 배아가 든 소형 표본 용기",
+  "중기 단계의 닭 배아가 든 소형 표본 용기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_small_specimen_container_embryo2.json": [
+  "큰 배아가 든 소형 표본 용기",
+  "후기 단계의 닭 배아가 든 소형 표본 용기."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_stepladder.json": [
+  "접이식 사다리",
+  "작은 접이식 사다리."
+ ],
+ "LoadedContent/VanillaContent/Items/BasicItems/item_tech_wire_spool.json": [
+  "기술 전선 타래",
+  "커다란 전선 타래."
+ ],
+ "LoadedContent/VanillaContent/Items/Batteries/item_large_battery.json": [
+  "대형 납축전지",
+  "에너지를 잔뜩 저장하는, 정말 꽤 무거운 배터리."
+ ],
+ "LoadedContent/VanillaContent/Items/Batteries/item_medium_battery.json": [
+  "중형 납축전지",
+  "제법 많은 에너지를 저장하는, 비교적 무거운 배터리."
+ ],
+ "LoadedContent/VanillaContent/Items/Batteries/item_power_core.json": [
+  "동력 코어",
+  "각종 첨단 기술로 솔직히 섬뜩할 만큼 많은 에너지를 저장하는 첨단 배터리. 동력 코어는 첨단 무기에 흔히 쓰입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Batteries/item_small_battery.json": [
+  "소형 납축전지",
+  "에너지를 조금 저장하는 소형 배터리."
+ ],
+ "LoadedContent/VanillaContent/Items/Batteries/item_wireless_battery.json": [
+  "무선 배터리",
+  "무선 전력 전송으로 스스로를 가득 충전해 두는 매우 진보된 동력 코어. 전력이 공급되는 맵에서 재충전됩니다. 저장된 에너지는 무선 전력이 없어도 사용할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Capacitors/item_advanced_capacitor.json": [
+  "고급 축전기",
+  "첨단 고급 축전기. MEG 도구에 장착하면 최대 축전기 충전량이 175 늘어납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Capacitors/item_energite_capacitor.json": [
+  "에너자이트 축전기",
+  "에너자이트와 백금으로 만든 이색적인 축전기. MEG 도구에 장착하면 최대 축전기 충전량이 250 늘어납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Capacitors/item_makeshift_capacitor.json": [
+  "임시 축전기",
+  "주로 구리와 밀랍으로 만든 간단한 축전기. MEG 도구에 장착하면 최대 축전기 충전량이 25 늘어납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Capacitors/item_standard_capacitor.json": [
+  "표준 축전기",
+  "주로 플라스틱과 알루미늄으로 만든 표준 축전기. MEG 도구에 장착하면 최대 축전기 충전량이 75 늘어납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Chemicals/item_ammonia_vial.json": [
+  "암모니아 바이알",
+  "고약한 냄새가 나는 무색 액체."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Chemicals/item_glycerol_vial.json": [
+  "글리세롤 바이알",
+  "아무 냄새도 나지 않는 무색의 끈적한 액체."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Chemicals/item_organic_acid_vial.json": [
+  "유기산 바이알",
+  "유기물에서 농축한, 부글부글 끓는 부식성 액체."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Chemicals/item_poison_vial.json": [
+  "독 바이알",
+  "초록색 액체가 든 병. 아무 냄새도 나지 않습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Chemicals/item_sulfuric_acid_vial.json": [
+  "황산 바이알",
+  "부글부글 끓는 부식성 액체."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_apple_chew.json": [
+  "사과 젤리",
+  "오래 씹을 수 있는 간식. 맛있는 달콤한 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_bana_chew.json": [
+  "바나 젤리",
+  "오래 씹을 수 있는 쫀득하고 크리미한 간식."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_blue_chew.json": [
+  "파란 젤리",
+  "오래 씹을 수 있는 간식. 맛있는 매콤한 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_citrica_chew.json": [
+  "시트리카 젤리",
+  "오래 씹을 수 있는 간식. 맛있는 시트러스 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_delicious_chew.json": [
+  "맛있는 젤리",
+  "오래 씹을 수 있는 정말 맛있는 간식. 달콤한 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_jiggly_chew.json": [
+  "말랑 젤리",
+  "새콤한 향이 나는, 오래 씹을 수 있는 말랑하고 쫀득한 간식."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_juicy_chew.json": [
+  "과즙 젤리",
+  "오래 씹을 수 있는 간식. 기운이 나는 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_orange_chew.json": [
+  "오렌지 젤리",
+  "오래 씹을 수 있는 간식. 식료품점 종이팩이 떠오르는 맛있는 시트러스 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_peach_chew.json": [
+  "복숭아 젤리",
+  "오래 씹을 수 있는 간식. 맛있는 달콤한 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_pumpkin_chew.json": [
+  "호박 젤리",
+  "오래 씹을 수 있는 간식. 맛있는 달콤한 향이 납니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/Fruit Chews/item_sweety_chew.json": [
+  "스위티 젤리",
+  "거북할 만큼 달콤한 냄새가 나는, 오래 씹을 수 있는 간식."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_baklava.json": [
+  "바클라바",
+  "달콤하고 짭짤한 재료로 만든 진한 디저트."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_big_dumpster_delight.json": [
+  "큰 쓰레기통 별미",
+  "끔찍한 음식 조합. 정말 최악입니다. 진짜 부끄러운 수준이에요."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_big_salad.json": [
+  "큰 샐러드",
+  "상한 부분을 떼어 낸 아삭한 상추 한 큰 그릇."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_big_sandwich.json": [
+  "큰 샌드위치",
+  "보통 샌드위치보다 큽니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_bread.json": [
+  "빵",
+  "대부분 탄수화물로 된 작은 덩어리."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_bread_loaf.json": [
+  "빵 한 덩이",
+  "탄수화물로 된 작은 빵 한 덩이."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_burned_food.json": [
+  "탄 음식",
+  "탄소가 풍부한 탄 덩어리. 부끄러운 줄 아세요."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_cake.json": [
+  "케이크",
+  "주로 탄수화물과 지방으로 이루어진 고열량 덩어리."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_chunky_nut_butter.json": [
+  "씹히는 견과 버터",
+  "지방과 고형분이 거의 섞일 만큼 곱게 간 견과 반죽."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_cornbread.json": [
+  "옥수수빵",
+  "옥수수로 만든 빵."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_dumpster_delight.json": [
+  "쓰레기통 별미",
+  "끔찍한 음식 조합. 정말 최악입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_dumpster_delight_pie.json": [
+  "쓰레기통 별미 파이",
+  "바삭한 파이 껍질이 동물 배설물을 감싸고 있습니다. 대체 왜 이런 걸 만든 거죠?"
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_dumpster_delight_snack.json": [
+  "쓰레기통 별미 간식",
+  "끔찍한 음식."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_feast.json": [
+  "잔치",
+  "세 가지 주재료로 만든 푸짐한 식사."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_hot_dog.json": [
+  "핫도그",
+  "창자 속에 넣어 익힌 어떤 고기를 빵으로 감싼 것."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_pancakes.json": [
+  "팬케이크",
+  "폭신하고 맛있는 구운 반죽 원반 한 더미."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_pie.json": [
+  "파이",
+  "바삭한 파이 껍질이 여러 재료를 감싸고 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_plated_meal.json": [
+  "접시 요리",
+  "두 가지 주재료로 만든 적당한 식사."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_plated_snack.json": [
+  "접시 간식",
+  "접시에 재료를 하나 올려놨군요. 참 잘했어요."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_roasted_nuts.json": [
+  "구운 견과",
+  "풍미를 살리려고 구운 견과."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_salad.json": [
+  "샐러드",
+  "상한 부분을 떼어 낸 아삭한 상추 한 그릇."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_sandwich.json": [
+  "샌드위치",
+  "복잡합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_smooth_nut_butter.json": [
+  "부드러운 견과 버터",
+  "지방과 고형분이 완전히 섞일 만큼 곱게 간 견과 반죽."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_sugar.json": [
+  "설탕",
+  "단맛이 나는 탄수화물 결정."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_sweet_bread.json": [
+  "단 빵",
+  "대부분 탄수화물로 된 작은 덩어리지만, 더 달콤합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_sweet_roll.json": [
+  "롤빵",
+  "달콤한 맛이 나는 맛있는 작은 롤빵."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_topped_salad.json": [
+  "토핑 샐러드",
+  "상한 부분을 떼어 내고 토핑을 조금 얹은, 아삭한 상추 한 그릇."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Cooking/item_wheat.json": [
+  "밀",
+  "맛있는 밀."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_cooked_organ_meat.json": [
+  "구운 내장 고기",
+  "구운 내장 고기 한 덩이."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_bladder.json": [
+  "사람 방광",
+  "신장에서 온 소변을 저장하는 속이 빈 근육 장기."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_heart.json": [
+  "사람 심장",
+  "심장은 온몸에 피를 보내는 순환계의 주요 장기입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_intestines.json": [
+  "창자",
+  "창자는 천연 소시지 껍질이며, 음식을 소화하는 데 쓰이기도 합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_kidney.json": [
+  "사람 신장",
+  "신장은 콩 모양의 장기입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_liver.json": [
+  "사람 간",
+  "간은 혈류 속 여러 대사 물질을 해독합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_lung.json": [
+  "사람 폐",
+  "폐는 공기에서 산소를 뽑아 혈류로 보내는 주요 호흡 기관입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_pancreas.json": [
+  "사람 췌장",
+  "췌장은 내분비계에 속한 소화 기관입니다. 무엇보다 혈당을 조절합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_spleen.json": [
+  "사람 비장",
+  "비장은 주로 혈액을 거르는 역할을 하는 장기입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Organs/item_human_stomach.json": [
+  "사람 위",
+  "위는 삼킨 것을 창자로 보내기 전에 잠시 저장하는 유기 장치입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Potions/item_empty_glass_vessel.json": [
+  "빈 유리병",
+  "여러 액체를 조금 담을 수 있는 원시적인 유리병."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Potions/item_empty_reinforced_vessel.json": [
+  "빈 강화 병",
+  "여러 액체를 담을 수 있는 강화 병. 많은 양의 액체를 담습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Potions/item_empty_standard_vessel.json": [
+  "빈 일반 병",
+  "여러 액체를 담을 수 있는 표준 규격의 빈 병. 표준량의 액체를 담습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_chicken_embryo.json": [
+  "닭 배아",
+  "이상할 만큼 큰 닭 배아. 아직은 간식 크기지만, 배아가 이 정도라면 다 자란 모습은 상상도 안 됩니다. 정신이 아득해지네요!"
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_raw_bacon.json": [
+  "생 베이컨",
+  "생 베이컨 조각. 모닥불이나 다른 조리 기구로 익히지 않으면 먹기에 위험할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_raw_choice_meat.json": [
+  "생 최상급 고기",
+  "질 좋은 고기 한 점. 모닥불이나 다른 조리 기구로 익히지 않으면 먹기에 위험할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_raw_crawler_meat.json": [
+  "생 크롤러 고기",
+  "그 가시투성이 놈들 중 하나에서 나온 힘줄과 내장 고기 덩어리. 모닥불이나 다른 조리 기구로 익히지 않으면 먹기에 위험할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_raw_human_meat.json": [
+  "생 인육",
+  "생 붉은 고기. 열원에 익혀 먹는 게 좋겠죠. 아니면… 그냥 발견한 자리에 두고 가든가요…"
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_raw_poultry.json": [
+  "생 가금육",
+  "어떤 조류에서 나온 생고기. 모닥불이나 다른 조리 기구로 익히지 않으면 먹기에 위험할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Raw Meat/item_raw_red_meat.json": [
+  "생 붉은 고기",
+  "생 붉은 고기. 모닥불이나 다른 조리 기구로 익히지 않으면 먹기에 위험할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/Vegetables/item_corn.json": [
+  "껍질 깐 옥수수",
+  "먹을 수 없는 섬유질을 벗겨 낸 옥수수 한 자루."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_antiparasitic_medicine.json": [
+  "구충제",
+  "몸을 기생충이 살기 어려운 환경으로 만들어 기생충이 장기에 자리 잡지 못하게 하는 약 가루. 진행 중인 초기 기생충 감염도 제거합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_cooked_pod_fruit.json": [
+  "구운 꼬투리 열매",
+  "요리하기 전에는 꿈틀거리던 꼬투리 같은 열매? 냄새가 지독합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_good_berry.json": [
+  "좋은 베리",
+  "어처구니없을 만큼 오랫동안 배를 부르게 해 주는 신기한 작은 베리. 다만… 두 개는 먹지 마세요."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_honeycomb.json": [
+  "벌집",
+  "육각형 밀랍 틀 속에 담긴 맛있고 달콤한 꿀. 벌집 속 꿀에는 항균 성분이 있어 상처 회복을 빠르게 해 줍니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_ipecac_medicine.json": [
+  "토근 약",
+  "속에 든 것을 입으로 게워 내게 만드는 시럽 약. 구토하면 위가 비워지고 상태 효과가 해제되며, 유익한 지속 효과도 사라집니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_pod_fruit.json": [
+  "꼬투리 열매",
+  "꿈틀거리는 꼬투리 같은 열매? 냄새가 지독합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_stimulant_medicine.json": [
+  "각성제",
+  "잠시 동안 달리기 속도와 신진대사를 크게 높여 주는 약 가루."
+ ],
+ "LoadedContent/VanillaContent/Items/Consumables/item_xenite_essence.json": [
+  "기묘한 정수",
+  "기묘한 물질의 작은 덩어리. 먹을 수 있는 것 같습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_cardboard_box0.json": [
+  "판지 상자",
+  "판지 상자 보관함."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_cardboard_box1.json": [
+  "판지 상자",
+  "판지 상자 보관함."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_cardboard_box2.json": [
+  "판지 상자",
+  "판지 상자 보관함."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_cardboard_box3.json": [
+  "판지 상자",
+  "판지 상자 보관함."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_construction_toolbag.json": [
+  "건설 공구 가방",
+  "보통 건설 공구를 넣는 가방이지만, 원한다면 아무거나 넣어도 되겠죠."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_tech_barrel.json": [
+  "기술 통",
+  "플라스틱과 금속 부품으로 잘 만든 통."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_tech_basin.json": [
+  "기술 대야",
+  "아주 기술적인 대야."
+ ],
+ "LoadedContent/VanillaContent/Items/Containers/item_tech_trash_receptacle.json": [
+  "기술 쓰레기통",
+  "쓰레기통."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_autocannon.json": [
+  "사이버네틱 팔 (오토캐논)",
+  "전기로 EM 탄을 발사하는 속사 오토캐논을 꺼내도록 설계된 사이버네틱 팔.",
+  "발사당 축전기 전하 5 소모"
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_behemoth.json": [
+  "사이버네틱 팔 (베히모스)",
+  "무책임할 만큼 많은 장갑으로 보호되는 사이버네틱 팔."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_bolt_driver.json": [
+  "사이버네틱 팔 (볼트 드라이버)",
+  "팔을 따라 배치된 복잡한 전자석으로 투사체를 하나씩 엄청난 속도로 가속하는 사이버네틱 팔.",
+  "발사당 축전기 전하 15 소모"
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_forgeblade.json": [
+  "사이버네틱 팔 (포지블레이드)",
+  "닿은 대상에 불을 붙일 수 있는 전열 칼날을 꺼내도록 설계된 사이버네틱 팔.",
+  "사용 중 초당 축전기 전하 1 소모."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_heavy.json": [
+  "사이버네틱 팔 (중장)",
+  "무게 부담이 커지는 대신 매우 튼튼하게 설계된 무거운 사이버네틱 팔."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_junker.json": [
+  "사이버네틱 팔 (고물)",
+  "주로 산업용으로 설계된 사이버네틱 팔. 육중해서 사용자에게 다소 부담을 주지만, 늘어난 방어력과 힘으로 충분히 만회합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_low_profile.json": [
+  "사이버네틱 팔 (로우 프로파일)",
+  "평범한 팔과 비슷하지만, 훨씬 덜 약하고 덜 유기적인 사이버네틱 팔."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_ratchet.json": [
+  "사이버네틱 팔 (래칫)",
+  "주로 경공업용으로 설계된 사이버네틱 팔. 육중하지만 사용자에게 큰 부담 없이 어느 정도 보호해 줍니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_sleek.json": [
+  "사이버네틱 팔 (매끈형)",
+  "첨단 사이버네틱 팔입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_arms_stripped.json": [
+  "사이버네틱 팔 (경량형)",
+  "불필요한 무게를 모두 덜어 낸 사이버네틱 팔."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_eyes_laser.json": [
+  "사이버네틱 눈 (레이저)",
+  "눈에서 고출력 레이저를 쏠 수 있게 해 주는 사이버네틱 눈.",
+  "레이저 눈 능력을 부여합니다.",
+  "발사 중 초당 축전기 전하 12 소모."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_eyes_synthetic.json": [
+  "사이버네틱 눈 (합성)",
+  "사용자에게 생물 체력 표시와 탄도 계산 장치를 제공하는 사이버네틱 눈.",
+  "월드에 생물 체력을 표시합니다.",
+  "투척물과 투사체의 예상 경로를 표시합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_heart_partially_synthetic.json": [
+  "사이버네틱 심장 (부분 합성)",
+  "전기를 이용해 사용자의 체력을 높이는, 합성 소재와 유기 소재를 섞어 만든 사이버네틱 심장."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_heart_synthetic.json": [
+  "사이버네틱 심장 (합성)",
+  "전기를 이용해 사용자의 체력을 높이는 합성 소재로 만든 사이버네틱 심장."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_behemoth.json": [
+  "사이버네틱 다리 (베히모스)",
+  "장갑이 엄청나게 두꺼운 사이버네틱 다리지만… 솔직히 말하면, 무책임할 만큼 육중합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_heavy.json": [
+  "사이버네틱 다리 (중장)",
+  "힘과 방어력에 최적화된 무거운 사이버네틱 다리. 다만 꽤 육중합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_jet.json": [
+  "사이버네틱 다리 (제트)",
+  "사용자의 기동성을 크게 높여 주는 날렵한 사이버네틱 다리. 설치하면 혈액량이 다소 줄지만, 늘어난 방어력으로 충분히 만회합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_junker.json": [
+  "사이버네틱 다리 (고물)",
+  "주로 산업용으로 설계된 사이버네틱 다리. 육중해서 사용자에게 다소 부담을 주지만, 늘어난 방어력과 힘으로 충분히 만회합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_low_profile.json": [
+  "사이버네틱 다리 (로우 프로파일)",
+  "기본적으로 평범한 다리지만, 약한 유기물을 튼튼하고 아름다운 기술로 바꾼 사이버네틱 다리."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_ratchet.json": [
+  "사이버네틱 다리 (래칫)",
+  "주로 경공업용으로 설계된 사이버네틱 다리. 육중하지만 사용자에게 큰 부담 없이 어느 정도 보호해 줍니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_sleek.json": [
+  "사이버네틱 다리 (매끈형)",
+  "사용자의 기동성을 크게 높여 주는 날렵한 사이버네틱 다리. 설치하면 혈액량이 다소 줄지만, 늘어난 방어력으로 충분히 만회합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_legs_stripped.json": [
+  "사이버네틱 다리 (경량형)",
+  "무게 부담과 기력 소모를 줄이려고 무게를 최대한 덜어 낸 사이버네틱 다리."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_lungs_partially_synthetic.json": [
+  "사이버네틱 폐 (부분 합성)",
+  "전기를 이용해 사용자의 기력을 높이는, 합성 소재와 유기 소재를 섞어 만든 사이버네틱 폐 한 쌍."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_lungs_synthetic.json": [
+  "사이버네틱 폐 (합성)",
+  "전기를 이용해 사용자의 기력을 높이는 합성 소재로 만든 사이버네틱 폐 한 쌍."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_stomach_bioreactor.json": [
+  "사이버네틱 위장 (바이오 반응로)",
+  "소화되지 않은 음식 일부를 사용해 추가 에너지 재생을 만들어 내는 사이버네틱 위장.",
+  "위장에 음식이 있는 동안 초당 축전기 전하 2를 생성합니다.",
+  "식량 소비 속도가 두 배가 됩니다.",
+  "기생충이 위벽에 들러붙어 결국 배를 뚫고 나오는 것을 막습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_stomach_metabolic.json": [
+  "대사 촉진 위장",
+  "위 속 내용물을 체력 재생으로 바꾸는 능력을 주는 사이버네틱 위장.",
+  "대사 가속 능력을 부여합니다. 음식이 평소의 10배 속도로 소모되며, 10초 동안 초당 체력 3을 회복합니다.",
+  "기생충이 위벽에 들러붙지 못하게 막습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_stomach_regurgitator.json": [
+  "사이버네틱 위장 (역류형)",
+  "위 속 내용물을 소모하며 스피터 산을 토해 내는 사이버네틱 위장.",
+  "역류 능력을 부여합니다. 위장 게이지를 소모하며 스피터 산을 토해 냅니다.",
+  "기생충이 위벽에 들러붙지 못하게 막습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/CyberneticImplants/item_cyber_stomach_synthetic.json": [
+  "사이버네틱 위장 (합성)",
+  "음식의 유익한 성분을 더 효율적으로 처리하는 합성 위장.",
+  "\"배부름\" 버프의 체력 재생량이 두 배가 됩니다.",
+  "기생충이 위벽에 들러붙지 못하게 막습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Decorations/item_xns_claw_piece_0.json": [
+  "발톱 석상 조각",
+  "석상의 한 조각. 스캔이 물질 표면을 뚫지 못해서 구성 성분은 알려 드릴 수 없습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Decorations/item_xns_claw_piece_1.json": [
+  "발톱 석상 조각",
+  "석상의 한 조각. 스캔이 물질 표면을 뚫지 못해서 구성 성분은 알려 드릴 수 없습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Decorations/item_xns_claw_piece_2.json": [
+  "발톱 석상 조각",
+  "석상의 한 조각. 스캔이 물질 표면을 뚫지 못해서 구성 성분은 알려 드릴 수 없습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/DummyItems/item_dummy_mystery_item.json": [
+  "수수께끼 아이템",
+  "아직 이 아이템을 발견하지 못했습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Furniture/item_energy_glove_pedestal.json": [
+  "에너지 장갑 받침대",
+  "다양한 첨단 소재로 만든 받침대."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/Instruments/Cymbals/item_cymbals.json": [
+  "심벌즈",
+  "소음을 내는 데 쓰는 시끄러운 장치."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/Instruments/Drum/item_drum.json": [
+  "북",
+  "주로 나무와 가죽으로 만든 타악기."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/Instruments/Tambourine/item_tambourine.json": [
+  "탬버린",
+  "정말 세련된 악기."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_bronze_axe.json": [
+  "청동 도끼",
+  "질긴 구리와 주석 합금 날을 단 잘 만든 도끼. 나무를 베고 그루터기를 제거하는 데 쓸 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_copper_axe.json": [
+  "구리 도끼",
+  "무른 금속으로 만든 형편없는 도끼. 그래도 막대기에 돌을 묶은 것보다는 낫습니다. 나무를 베고 그루터기를 제거하는 데 쓸 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_granite_axe.json": [
+  "화강암 도끼",
+  "화강암으로 만든 도끼. 그게 전부입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_iron_axe.json": [
+  "철 도끼",
+  "철 날을 단 단순하고 잘 만든 도끼. 나무를 베고 그루터기를 제거하는 데 쓸 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_jewel_axe.json": [
+  "보석 도끼",
+  "화려한 사람이 적의 두개골을 쪼갤 때 쓰는 화려한 도끼."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_piezo_axe.json": [
+  "압전 도끼",
+  "이 첨단 도끼는 첨단 전자 장치로 정전기 축전기를 내장했습니다.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_primitive_axe.json": [
+  "원시 도끼",
+  "식물 섬유로 막대기에 돌을 대충 묶은 것. 나무를 베고 그루터기를 제거하는 데 쓸 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_silver_axe.json": [
+  "은 도끼",
+  "이 갈고리 모양 도끼로 악마의 두개골을 쪼개세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_steel_axe.json": [
+  "강철 도끼",
+  "스테인리스강으로 만든 원형 도끼로, 꽤 빠르게 공격할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Axes/item_titanium_axe.json": [
+  "티타늄 도끼",
+  "주로 티타늄으로 만든 가벼운 첨단 도끼."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_aluminum_bat.json": [
+  "알루미늄 배트",
+  "야구용으로만 쓰거나, 그냥 뭔가를 때리고 싶을 때 쓰세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_bone_club.json": [
+  "뼈 곤봉",
+  "이걸로 모노리스 앞 결투에서 이길 수 있을 겁니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_bronze_club.json": [
+  "청동 곤봉",
+  "뭐든 후려칠 수 있는 무거운 금속 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_copper_club.json": [
+  "구리 곤봉",
+  "뭐든 후려칠 수 있는 무거운 금속 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_iron_club.json": [
+  "철 곤봉",
+  "뭐든 후려칠 수 있는 무거운 금속 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_jewel_club.json": [
+  "보석 곤봉",
+  "뭐든 후려칠 수 있는 무거운 금속 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_piezo_club.json": [
+  "압전 곤봉",
+  "이 첨단 곤봉은 첨단 전자 장치로 정전기 축전기를 내장했습니다.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_primitive_club.json": [
+  "원시 곤봉",
+  "곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_silver_club.json": [
+  "은 곤봉",
+  "뭐든 후려칠 수 있는 무거운 금속 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_skull_club.json": [
+  "해골 곤봉",
+  "나무 곤봉도 이것만큼 쓸 만하지만, 원한다면 끝에 사람 두개골을 꽂아 모독할 수도 있습니다. 부끄러운 무기입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_steel_club.json": [
+  "강철 곤봉",
+  "뭐든 후려칠 수 있는 무거운 금속 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_tech_wrench.json": [
+  "기술 렌치",
+  "이걸로 후려쳐요, 어서요, 괜찮아요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_titanium_club.json": [
+  "티타늄 곤봉",
+  "주로 티타늄으로 만든 첨단 곤봉."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Clubs/item_wooden_club.json": [
+  "나무 곤봉",
+  "한 세기도 더 전에 북극 물범이 멸종할 때 함께 사라졌습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_combat_knife.json": [
+  "전투용 나이프",
+  "날카로운 강철 칼날."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_makeshift_shiv.json": [
+  "임시 칼",
+  "간신히 형태를 유지하는 기본적인 날붙이."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_piezo_dagger.json": [
+  "압전 단검",
+  "정전기 축전기를 내장한 날카로운 단검.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_scalpel.json": [
+  "메스",
+  "의료용 강철로 만든 작은 칼날."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_skinning_knife.json": [
+  "곡선 단검",
+  "근육에서 가죽을 벗겨 낼 수 있는 엄청나게 날카로운 도구."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_stone_dagger.json": [
+  "돌 단검",
+  "조잡한 돌 단검."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Daggers/item_xenostone_dagger.json": [
+  "제노스톤 단검",
+  "미지의 물질로 만든 단검.",
+  "근원 에너지가 집중된다"
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/EnergyGlove/item_energy_glove.json": [
+  "에너지 장갑",
+  "이 장갑은 주 공격을 충전하면 에너지 구체를 던지고, 보조 공격으로 에너지를 칼날 모양으로 만듭니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Fists/item_fists.json": [
+  "주먹",
+  "당신의 주먹. 너무 극악무도한 짓은 하지 마세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Greatswords/item_iron_greatsword.json": [
+  "철 대검",
+  "주로 철로 만든 크고 무거운 검."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Greatswords/item_piezo_greatsword.json": [
+  "압전 대검",
+  "정전기 축전기를 내장한 크고 무거운 검.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Greatswords/item_steel_greatsword.json": [
+  "강철 대검",
+  "주로 강철로 만든 크고 무거운 검."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_bronze_pick.json": [
+  "청동 곡괭이",
+  "더 단단한 물질도 파고들 수 있는 곡괭이."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_copper_pick.json": [
+  "구리 곡괭이",
+  "가장 기본적인 곡괭이로, 파는 속도가 매우 느립니다. 흙과 돌을 파는 것 말고는 별 쓸모가 없습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_hephaestus_pick.json": [
+  "헤파이스토스 곡괭이",
+  "여러 금속 합금으로 정밀하게 가공한 곡괭이."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_iron_pick.json": [
+  "철 곡괭이",
+  "철로 만든 채굴용 곡괭이."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_jewel_pick.json": [
+  "보석 곡괭이",
+  "이 슈퍼 곡괭이로 멋진 걸 파 보세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_piezo_pick.json": [
+  "압전 곡괭이",
+  "이 첨단 곡괭이는 어째서인지 첨단 전자 장치로 정전기 축전기를 내장했습니다.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_silver_pick.json": [
+  "은 곡괭이",
+  "흡혈귀 블록과 늑대인간 타일에 효과적입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_steel_pick.json": [
+  "강철 곡괭이",
+  "이 빠른 곡괭이로 차세대 채굴 도구의 세계에 들어서세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Picks/item_titanium_pick.json": [
+  "티타늄 곡괭이",
+  "주로 티타늄으로 만든 가벼운 첨단 곡괭이."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Skillet/item_skillet.json": [
+  "프라이팬",
+  "튼튼하고 묵직한 무쇠 프라이팬."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_bronze_spear.json": [
+  "청동 창",
+  "머리가 무거운 독특한 창. 근접전에서는 별 쓸모가 없습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_copper_spear.json": [
+  "구리 창",
+  "동전 냄새가 나는 구리 창."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_iron_spear.json": [
+  "철 창",
+  "중거리에서는 다른 근접 무기보다 확실히 유리하지만, 근접전에서는 거의 쓸모가 없습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_jewel_spear.json": [
+  "보석 창",
+  "이 하트 모양 창끝으로 적에게 사랑과 행복을 꽂아 주세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_piezo_spear.json": [
+  "압전 창",
+  "이 첨단 창은 첨단 전자 장치로 정전기 축전기를 내장했습니다.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_silver_spear.json": [
+  "은 창",
+  "흡혈귀와 늑대인간의 심장에 이걸 찔러 넣어 죽이세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_steel_spear.json": [
+  "강철 창",
+  "최고급 강철로 만든 빠른 창으로, 먼 거리에서 적과 싸울 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Spears/item_titanium_spear.json": [
+  "티타늄 창",
+  "주로 티타늄으로 만든 가벼운 첨단 창."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_bronze_sword.json": [
+  "청동 검",
+  "잘 만든 묵직한 칼날. 마음에 듭니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_carbon_fiber_machete.json": [
+  "탄소 섬유 마체테",
+  "탄소 섬유로 만든 튼튼하고 가벼운 칼날."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_copper_sword.json": [
+  "구리 검",
+  "기본적인 금속 칼날."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_iron_sword.json": [
+  "철 검",
+  "좀 더 문명화된 시대를 위한 우아한 무기."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_jewel_sword.json": [
+  "보석 검",
+  "최고급 보석으로 벼려 낸 훌륭한 칼날."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_piezo_sword.json": [
+  "압전 검",
+  "이 첨단 검은 첨단 전자 장치로 정전기 축전기를 내장했습니다.",
+  "다음 근접 공격이 저장된 에너지를 방출해 에너지 피해가 25% 증가합니다. 3초에 걸쳐 재충전됩니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_razor_leaf_sword.json": [
+  "면도날 잎 검",
+  "특히 질긴 식물의 찌르는 부분을 본떠 만든 날카로운 칼날.\n\n완전히 충전한 강공격은 대상에게 10초 동안 15의 출혈 피해를 줍니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_silver_sword.json": [
+  "은 검",
+  "언데드와 주술을 행하는 자들에게 특히 효과적입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_steel_sword.json": [
+  "강철 검",
+  "질 좋은 담금질 강철 칼날. 정말 거의 뭐든 벨 수 있을 것 같습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_titanium_sword.json": [
+  "티타늄 검",
+  "주로 티타늄으로 만든 가벼운 첨단 검."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/Swords/item_wooden_sword.json": [
+  "나무 검",
+  "혼자 가는 건 위험하지만, 이걸 든다고 딱히 나아지진 않습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/WarHammers/item_pyre_mallet.json": [
+  "화염 망치",
+  "기묘하고 따뜻한 에너지를 내뿜는 크고 무거운 타격 무기."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/WarHammers/item_sledgehammer.json": [
+  "대형 해머",
+  "크고 무거운 타격 무기."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/MeleeWeapons/WarHammers/item_tortoise_hammer.json": [
+  "거북 망치",
+  "부수는 데 쓰는 크고 튼튼한 망치. 성분으로 보아 독 포자 꼬투리를 치면 반응할 것 같습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/Minigun/item_minigun.json": [
+  "미니건",
+  "분당 수천 발을 쏟아낼 수 있는, 여러 개의 회전 총열을 가진 속사 기관총. 5.56 탄을 사용합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/Nutchucker/item_nutchucker.json": [
+  "견과 투척기",
+  "견과와 씨앗을 던지는 공학의 경이. 발사 버튼을 누르고 있으면 감기 시작하니, 견과(와 씨앗)가 날아가는 걸 지켜보세요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/OminousWand/item_ominous_wand_green.json": [
+  "불길한 지팡이",
+  "기묘하고 불길한 지팡이. 주변에서 에너지를 흡수할 수 있는 것 같습니다. 특히 하늘에 그 붉은 혜성이 보일 때요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/OminousWand/item_ominous_wand_orange.json": [
+  "불길한 지팡이",
+  "기묘하고 불길한 지팡이. 주변에서 에너지를 흡수할 수 있는 것 같습니다. 특히 하늘에 그 붉은 혜성이 보일 때요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/OminousWand/item_ominous_wand_purple.json": [
+  "불길한 지팡이",
+  "기묘하고 불길한 지팡이. 주변에서 에너지를 흡수할 수 있는 것 같습니다. 특히 하늘에 그 붉은 혜성이 보일 때요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/OminousWand/item_ominous_wand_white.json": [
+  "불길한 지팡이",
+  "기묘하고 불길한 지팡이. 주변에서 에너지를 흡수할 수 있는 것 같습니다. 특히 하늘에 그 붉은 혜성이 보일 때요."
+ ],
+ "LoadedContent/VanillaContent/Items/HeldItems/RangedWeapons/Slingshot/item_slingshot.json": [
+  "새총",
+  "두 갈래에 고무줄을 묶어 발사체를 극적인 속도로 날려 보낼 수 있는 도구."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/HumanArm/item_human_arm_pale.json": [
+  "잘린 사람 팔",
+  "다양한 원자가 들어 있는 잘린 사람 팔."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/HumanLeg/item_human_leg_pale.json": [
+  "잘린 사람 다리",
+  "다양한 원자가 들어 있는 잘린 사람 다리."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/item_cement_bag.json": [
+  "시멘트 포대",
+  "커다란 시멘트 포대. 솔직히 그리 쓸모 있진 않지만, 사람을 때릴 수는 있어요!"
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/item_chicken_fetus.json": [
+  "닭 태아",
+  "비정상적으로 큰 닭 태아로 보입니다. 크기는 크지만 아직 다 자라려면 먼 것 같습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/item_large_paint_can.json": [
+  "큰 페인트 통",
+  "페인트를 담기 위한 큰 알루미늄 통."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/item_mature_chicken_fetus.json": [
+  "성숙한 닭 태아",
+  "비정상적으로 큰 닭 태아로 보입니다. 거의 다 자란 것 같습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/item_paint_brush.json": [
+  "페인트 붓",
+  "보통 무언가를 칠할 때 쓰지만, 원하면 이걸로 때릴 수도 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/MeleeWeapons/item_paint_roller.json": [
+  "페인트 롤러",
+  "커다란 페인트 롤러. 보통 먼 곳을 칠할 때 쓰지만, 급할 땐 근접 무기로도 쓸 만합니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Ore/item_energite_ingot.json": [
+  "에너자이트 막대",
+  "순수한 에너자이트 막대. 만지면 차갑고, 두드려도 아무 소리가 나지 않는 것 같습니다. 이 물질은 어떻게든 에너지를 흡수할 수 있는 것 같습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Ore/item_energite_ore.json": [
+  "에너자이트 광석",
+  "이상한 금속 광석. 만지면 차갑습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Ore/item_titanium_ingot.json": [
+  "티타늄 주괴",
+  "티타늄 주괴. 매우 강하고 가벼운 금속입니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Ore/item_titanium_ore.json": [
+  "티타늄 광석",
+  "대부분 티타늄으로 이루어진 광석. 고급 제련로에서 가공할 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_breaker_box.json": [
+  "배전함",
+  "배전함."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_exp_pipes0.json": [
+  "노출 배관 0",
+  "노출된 배관."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_input_jack.json": [
+  "입력 잭",
+  "입력 잭."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_loudspeaker.json": [
+  "확성기",
+  "확성기."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_outlet.json": [
+  "콘센트",
+  "콘센트."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_return_vent.json": [
+  "환기구",
+  "환기구."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_support_beam.json": [
+  "기술 지지대",
+  "기술 지지대."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_support_beam_seg.json": [
+  "기술 지지대 마디",
+  "기술 지지대 마디."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_bd_support_beam_top.json": [
+  "기술 지지대 상단",
+  "기술 지지대 상단."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_blank_blackboard.json": [
+  "빈 칠판",
+  "빈 칠판."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_generator_blackboard.json": [
+  "발전기 칠판",
+  "파이오니어 기지 발전기의 올바른 작동법에 관한 도표로 가득한 칠판."
+ ],
+ "LoadedContent/VanillaContent/Items/Placeables/item_hahns_plaque.json": [
+  "격려 명판",
+  "격려 문구가 적힌 명판."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Motes/item_large_mote_of_thanks.json": [
+  "큰 감사의 티끌",
+  "손에 쥐면 감사한 마음이 드는 기묘한 티끌. 베풂의 가마솥에 던져 넣고 무슨 일이 일어나는지 보세요!"
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Motes/item_medium_mote_of_thanks.json": [
+  "중간 감사의 티끌",
+  "손에 쥐면 감사한 마음이 드는 기묘한 티끌. 베풂의 가마솥에 던져 넣고 무슨 일이 일어나는지 보세요!"
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Motes/item_small_mote_of_thanks.json": [
+  "작은 감사의 티끌",
+  "손에 쥐면 감사한 마음이 드는 기묘한 티끌. 베풂의 가마솥에 던져 넣고 무슨 일이 일어나는지 보세요!"
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Nuts/item_bust_nut.json": [
+  "버스트넛",
+  "너무 흔들면 폭발하는 불안정한 견과. 맨 흙에 심으면 아름다운 식물로 자라지만… 조심해서 심으세요."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Nuts/item_butt_nut.json": [
+  "버터넛",
+  "버터 향이 나는 불안정한 견과. 맨 흙 위에 떨어뜨리면 심을 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Nuts/item_hard_nut.json": [
+  "단단한 견과",
+  "단단한 견과. 맨 흙 위에 떨어뜨리면 심을 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Nuts/item_podfruit_seed.json": [
+  "꼬투리 열매 씨앗",
+  "이건… 끝이 엄청나게 뾰족한 씨앗입니다. 맨 흙 위에 떨어뜨리면 심을 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Nuts/item_spray_nut.json": [
+  "스프레이넛",
+  "건드리면 견과 파편을 흩뿌리는 불안정한 견과. 빨리 움직이는 걸 싫어하는 것 같습니다. 맨 흙 위에 떨어뜨리면 심을 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_apple_seed.json": [
+  "사과 씨앗",
+  "사과나무 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_bana_seed.json": [
+  "바나 씨앗",
+  "바나 덤불 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_bloo_seed.json": [
+  "블루 씨앗",
+  "블루 나무 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_citrica_seed.json": [
+  "시트리카 씨앗",
+  "시트리카 열매가 열리는 빽빽하고 질긴 덤불로 자랍니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_corn_seed.json": [
+  "옥수수 알갱이",
+  "맨 흙에 심으면 이 단순한 낟알이 옥수수 몇 자루가 열리는 큰 줄기로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_cotton_seed.json": [
+  "목화씨",
+  "목화 줄기 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_delicious_seed.json": [
+  "맛있는 씨앗",
+  "맛있는 열매가 열리는 나무의 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_grass_seed.json": [
+  "풀씨",
+  "맨 흙에 심으면 풀이 자라는 씨앗."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_jiggly_seed.json": [
+  "말랑 씨앗",
+  "기묘한 말랑 열매 같은 것이 열리는, 어딘가 낯익은 나무의 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_juicy_seed.json": [
+  "과즙 씨앗",
+  "기묘한 과즙 열매가 열리는 낯익은 나무의 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_ominous_seed.json": [
+  "불길한 씨앗",
+  "불길해 보이는 씨앗 같습니다. 맨 흙에 심으면 아마… 뭔가로 자라겠죠."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_orange_seed.json": [
+  "오렌지 씨앗",
+  "기묘한 주황색 열매가 열리는 낯익은 나무의 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_peach_seed.json": [
+  "복숭아 씨앗",
+  "복숭아나무 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_sweety_seed.json": [
+  "스위티 씨앗",
+  "기묘하고 달콤한 열매가 열리는 낯익은 나무의 씨앗. 맨 흙에 심으면 거대한 나무로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/Seeds/item_wheat_seed.json": [
+  "밀 씨앗",
+  "맨 흙에 심으면 이 단순한 씨앗이 큰 밀 줄기로 자랄 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/item_beehive.json": [
+  "벌집 머리",
+  "벌이 가득한 벌집."
+ ],
+ "LoadedContent/VanillaContent/Items/Throwables/item_clay_firepot.json": [
+  "점토 화염 항아리",
+  "불안정한 폭발성 물질로 채운 깨지기 쉬운 점토 항아리."
+ ],
+ "LoadedContent/VanillaContent/Items/Tools/item_glassblowing_pipe.json": [
+  "유리 불기 대롱",
+  "녹은 유리를 불어 병으로 만드는 구리 대롱."
+ ],
+ "LoadedContent/VanillaContent/Items/Tools/item_salad_tongs.json": [
+  "샐러드 집게",
+  "맛있는 샐러드를 만들 수 있는 샐러드 집게."
+ ],
+ "LoadedContent/VanillaContent/Items/Tools/item_salad_tosser.json": [
+  "샐러드 버무리개",
+  "우주 시대 소재로 만든 첨단 샐러드 버무리개. 더 큰 샐러드를 만들 수 있습니다."
+ ],
+ "LoadedContent/VanillaContent/Structures/LargeSpecimenContainer/structure_large_specimen_container.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/LargeSpecimenContainer/structure_specimen_container_chicken_fetus.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/LargeSpecimenContainer/structure_specimen_container_mature_chicken_fetus.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_empty_xenostone_sconce.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_filled_xenostone_sconce.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_xenostone_decor_claw.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_xenostone_decor_runestone.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_xenostone_decor_stonestack0.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_xenostone_decor_stonestack1.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_xenostone_ringstone_empty.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/XenoidDecorations/structure_xenostone_ringstone_filled.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_barricade.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_materials.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_panels.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_posts.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_scaffold.json": [
+  "못",
+  "못",
+  "유리"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_wall_tarp_large.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_construction_wall_tarp_small.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_corroded_coolant_tank.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_corroded_wooden_crate.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_data_storage.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_extension_ladder.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_generator_coolant.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_server_stack.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_stacked_construction_panels.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_tech_window_round1.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_tech_window_square3.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/Structures/structure_tech_window_square4.json": [
+  "못",
+  "못"
+ ],
+ "LoadedContent/VanillaContent/recipes.xml": [
+  "밀랍"
+ ],
+ "XML/RecipeData.xml": [
+  "음식",
+  "열매",
+  "통나무",
+  "통나무",
+  "거름",
+  "산",
+  "탄소",
+  "탄소",
+  "지방류",
+  "산",
+  "산",
+  "진흙",
+  "주석",
+  "구리",
+  "산",
+  "산",
+  "탄소",
+  "산",
+  "주석",
+  "구리",
+  "머리 부분",
+  "머리 부분",
+  "통나무",
+  "판자",
+  "통나무",
+  "통나무",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "통나무",
+  "탄환",
+  "탄환",
+  "탄환",
+  "탄환",
+  "탄환",
+  "탄환",
+  "탄환",
+  "탄환",
+  "탄환",
+  "산",
+  "알루미늄",
+  "산화철",
+  "밀랍",
+  "끈",
+  "동물 배설물",
+  "연료",
+  "손잡이",
+  "지방",
+  "지방",
+  "지방",
+  "지방",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "버클",
+  "버클",
+  "버클",
+  "버클",
+  "버클",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "통나무",
+  "통나무",
+  "통나무",
+  "통나무",
+  "통나무",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "버클",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "손잡이",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "끈",
+  "충전재",
+  "끈",
+  "버클",
+  "끈",
+  "연료",
+  "기본 재료",
+  "천",
+  "탄소",
+  "전해질",
+  "버섯",
+  "견과",
+  "버섯",
+  "고기",
+  "글레이즈",
+  "고기",
+  "글레이즈",
+  "버섯",
+  "글레이즈",
+  "고기",
+  "글레이즈",
+  "개미 구근",
+  "열매",
+  "고기",
+  "지방",
+  "지방",
+  "지방",
+  "지방",
+  "지방",
+  "지방",
+  "견과",
+  "지방",
+  "지방",
+  "글레이즈",
+  "호박",
+  "호박",
+  "지방",
+  "지방",
+  "지방",
+  "고기",
+  "씨앗",
+  "씨앗",
+  "용기",
+  "용기",
+  "용기",
+  "강인함",
+  "체질",
+  "용기",
+  "용기",
+  "판자",
+  "통나무",
+  "통나무",
+  "통나무",
+  "통나무"
+ ]
+}

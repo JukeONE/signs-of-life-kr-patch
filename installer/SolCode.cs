@@ -26,7 +26,12 @@ static class SolCode
         string he = Patcher.Md5(exe), hd = Patcher.Md5(dll);
         if (he != c[1] || hd != c[2])
         {
-            if (IsDone(dll)) { Patcher.Log("이미 적용: " + c[3]); return null; }
+            if (IsDone(dll))
+            {
+                if (Has(exe, System.Text.Encoding.Unicode.GetBytes("슈타인 박사"))) { Patcher.Log("이미 적용: " + c[3]); return null; }
+                Patcher.Log("! 예전 버전 한글패치가 적용되어 있습니다. [복원] 후 다시 [설치]해 주세요.");
+                return false;
+            }
             Patcher.Log("! 게임 버전이 달라 건너뜀: " + c[3]);
             return false;
         }
@@ -49,6 +54,7 @@ static class SolCode
 
         var ex = ModuleDefinition.ReadModule(new MemoryStream(exeBytes), new ReaderParameters { AssemblyResolver = res, ReadingMode = ReadingMode.Immediate });
         PatchDrawName(ex, fld2);
+        PatchSpeaker(ex);
         var ms2 = new MemoryStream(); ex.Write(ms2);
         ex.Dispose(); mg2.Dispose(); res.Dispose();
         GC.Collect(); GC.WaitForPendingFinalizers();
@@ -59,6 +65,21 @@ static class SolCode
         File.WriteAllBytes(exe, ms2.ToArray());
         Patcher.Log("적용: " + c[3]);
         return true;
+    }
+
+    static bool Has(string path, byte[] m)
+    {
+        try
+        {
+            var b = File.ReadAllBytes(path);
+            for (int i = 0; i + m.Length <= b.Length; i++)
+            {
+                int k = 0; while (k < m.Length && b[i + k] == m[k]) k++;
+                if (k == m.Length) return true;
+            }
+        }
+        catch { }
+        return false;
     }
 
     static bool IsDone(string dll)
@@ -244,6 +265,29 @@ static class SolCode
         p.InsertAfter(ld, p.Create(OpCodes.Call, concat));
         p.InsertAfter(ld, p.Create(OpCodes.Ldsfld, ex.ImportReference(fld)));
         foreach (var i in dpn.Body.Instructions) i.OpCode = Long(i.OpCode);
+    }
+
+    // DialogueBox.DisplaySpeakerName: 코드에 박힌 화자 이름을 한글로 표시 (내부 비교용 값은 그대로)
+    static void PatchSpeaker(ModuleDefinition ex)
+    {
+        var box = ex.GetType("SignsOfLife.Dialogue.DialogueBox");
+        var m = box.Methods.First(x => x.Name == "DisplaySpeakerName");
+        var eq = (MethodReference)m.Body.Instructions.First(i => i.OpCode == OpCodes.Call && ((MethodReference)i.Operand).Name == "op_Equality").Operand;
+        var p = m.Body.GetILProcessor();
+        var first = m.Body.Instructions[0];
+        string[] map = { "Dr. Stein", "슈타인 박사", "Larry", "래리", "Billy", "빌리", "Aethon", "아이톤" };
+        for (int k = 0; k < map.Length; k += 2)
+        {
+            var next = p.Create(OpCodes.Nop);
+            p.InsertBefore(first, p.Create(OpCodes.Ldarg_0));
+            p.InsertBefore(first, p.Create(OpCodes.Ldstr, map[k]));
+            p.InsertBefore(first, p.Create(OpCodes.Call, eq));
+            p.InsertBefore(first, p.Create(OpCodes.Brfalse, next));
+            p.InsertBefore(first, p.Create(OpCodes.Ldstr, map[k + 1]));
+            p.InsertBefore(first, p.Create(OpCodes.Ret));
+            p.InsertBefore(first, next);
+        }
+        foreach (var i in m.Body.Instructions) i.OpCode = Long(i.OpCode);
     }
 }
 
