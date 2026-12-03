@@ -1,0 +1,4 @@
+기본 배경음 (고정): FTL 한글패치 설치기와 같은 곡을 모노 48kbps(32kHz)로 줄인 것 (약 0.98MB)
+"Psychedelic Blues Rock Instrumental" by nickpanek (Pixabay, Pixabay Content License — 무료 사용 가능)
+원본(128kbps 스테레오 2.6MB)에서 ffmpeg -ac 1 -ar 32000 -c:a libmp3lame -b:a 48k 로 변환
+bgm.env, bgm.beat는 스피커/음표 움직임용 데이터 (bgm.mp3와 한 세트). 곡을 바꿀 때는 셋을 같이 바꿀 것.

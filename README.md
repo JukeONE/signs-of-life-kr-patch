@@ -1,0 +1,47 @@
+# Signs of Life 한글패치 — by.김쥬크
+
+Steam판 **Signs of Life** (Build 26575361) 한글패치입니다.
+
+## 설치
+1. [Releases](../../releases)에서 `SignsOfLife_KR_v1.0.zip`을 받아 압축을 풉니다.
+2. 게임을 끈 상태에서 `SignsOfLife_KR_v1.0.exe`를 실행합니다. Steam 게임 폴더를 자동으로 찾습니다 (못 찾으면 **[폴더]**로 `Signs of Life.exe`가 있는 폴더를 고르세요).
+3. **[설치]**를 누르고, 평소처럼 게임을 실행합니다.
+
+- **[복원]**을 누르면 게임 파일이 설치 전과 똑같이 돌아갑니다.
+- 바꾼 원본 파일은 `파일이름.kjbak`으로 백업되고, 게임 폴더에 설치 기록 `kimjuke_patch.txt`가 남습니다.
+- 설치 파일에는 게임 원본 데이터가 들어 있지 않습니다. 정품 게임 파일에 번역과 바뀐 부분만 적용합니다.
+- 서명 없는 프로그램이라 Windows 경고가 뜨면 [추가 정보] → [실행]을 누르세요.
+- 필요 환경: Windows 10/11 (.NET Framework 4.x 기본 포함)
+
+## 주의사항
+- **Build 26575361용**입니다. 설치기는 파일이 이 빌드의 원본과 똑같을 때만 바꾸고, 다르면 "버전이 달라 건너뜀"으로 건너뜁니다 (게임이 깨지지 않도록).
+- 게임이 업데이트되면 먼저 [복원]을 누르고, 새 빌드용 한글패치가 나오면 다시 설치하세요.
+- 예전 한글 모드(`문서\My Games\Signs of Life\Mods\KoreanPatch`)가 있으면 이 패치 위에 예전 번역을 덮어씁니다. 게임 [모드] 메뉴에서 끄거나 그 폴더를 지워 주세요.
+
+## 내용
+- 메뉴·설정·튜토리얼·대사(AGIS 일반/로봇 말투)·아이템·무기·도감·레시피·타일·상태 효과·데이터패드·일지·도움말 등 게임 문구 6,444문장 한글화
+- 한글 글꼴: 나눔고딕 ExtraBold를 게임의 보조 글꼴 자리에 넣어, 영문·숫자는 원래 글꼴(Russo One) 그대로 두고 한글만 나눔고딕으로 표시
+- **캐릭터 이름 한글 입력** (게임 실행 파일과 엔진을 설치할 때 고침)
+  - 이름 칸에 한글·숫자·띄어쓰기 입력 가능 (파일 이름에 못 쓰는 기호는 막음)
+  - 조합 중인 글자가 이름 칸에 바로 보임
+  - 조합 중 백스페이스가 앞 글자까지 지우지 않음
+  - 2초 동안 입력이 없으면 글자가 자동 확정되어, 백스페이스 한 번에 한 글자씩 지워짐
+- 용어: 단축바(Hotbar), 제작법(Recipe), 리스폰(Respawn), 파이오니어 기지(Pioneer Station)
+
+## 원리
+- 번역: `Content/Config`의 JSON 17개에서 화면에 표시되는 칸만 바꿉니다. 설치기는 원본 파일의 MD5를 확인한 뒤, 지정한 위치에 한글 문자열만 끼워 넣습니다 (`patch/kjdata/*.kjs`, 원문 미포함).
+- 글꼴: `Content/Fonts/NotoSans/NotoSansArmenian-Regular.ttf` 자리에 나눔고딕 ExtraBold (게임이 Noto 글꼴들을 대체 글꼴로 이어 쓰는 구조를 이용).
+- 이름 입력: 설치기가 Mono.Cecil로 `Signs of Life.exe`(이름 글자 필터, 이름 칸 표시)와 `MonoGame.Framework.dll`(SDL 한글 조합 이벤트, 조합 중 백스페이스 무시, imm32로 자동 확정)을 고칩니다 (`installer/SolCode.cs`).
+
+## 저장소 구성
+- `text/` 한글 번역 표 (JSON 위치 → 한글, 원문은 저작권 때문에 포함하지 않음)
+- `patch/` 설치 명령(`kjpatch.txt`), 번역 끼워 넣기 자료(`kjdata/*.kjs`), 한글 글꼴
+- `installer/` 김쥬크 설치기 소스 (C# WinForms, 주크박스 창·패치 로직·코드 패치)
+- `lib/`, `tools/`, `music/` Mono.Cecil, 빌드·API 검사 도구, 배경음 박자 자료 (배경음 곡 파일은 포함하지 않음)
+- `licenses/` 글꼴 라이선스
+- 빌드: `music/bgm.mp3`를 넣은 뒤 `NAME=SignsOfLife_KR_v1.0 CECIL=1 sh tools/build.sh`
+
+## 감사
+- 한글 글꼴: 나눔고딕 (NAVER) — SIL Open Font License 1.1, 수정하지 않고 포함
+- 배경음: "Psychedelic Blues Rock Instrumental" by nickpanek ([Pixabay](https://pixabay.com/)) — Pixabay Content License, 설치기 안에만 포함
+- 원작: [Signs of Life](https://store.steampowered.com/app/263200/) (Steam)
