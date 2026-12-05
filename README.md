@@ -25,6 +25,8 @@ Steam판 **Signs of Life** (Build 26575361) 한글패치입니다.
 - 대화창 화자 이름(슈타인 박사, 래리, 빌리, 아이톤) 한글 표시
 - 구조물 이름 한글화, 실행 파일 안에 직접 들어 있는 화면 문구(무기 능력치, 장비 창 효과, 통신 콘솔 메시지, 체스 말 등) 한글화
 - 엘리베이터 층 표지판 그림 한글화 (함교·식당·수경재배·숙소·의무실·냉동 수면실·장비실/발전기실 + 격납고)
+- 보급실 진단 모니터 글자 그림 한글화 (MEG 시스템 진단·채굴·잡기·조명·완료·스캔)
+- 슈타인 박사·래리 대사의 하게체를 자연스러운 반말로 정리
 - 한글 글꼴: SoL Hangul Gothic (나눔고딕 ExtraBold의 세로 기준값만 게임 글꼴에 맞춘 수정본)을 게임의 보조 글꼴 자리에 넣어, 영문·숫자는 원래 글꼴(Russo One) 그대로 두고 한글만 이 글꼴로 표시
 - **캐릭터 이름 한글 입력** (게임 실행 파일과 엔진을 설치할 때 고침)
   - 이름 칸에 한글·숫자·띄어쓰기 입력 가능 (파일 이름에 못 쓰는 기호는 막음)
@@ -35,7 +37,7 @@ Steam판 **Signs of Life** (Build 26575361) 한글패치입니다.
 
 ## 원리
 - 번역: `Content/Config`의 JSON 18개, `Content/LoadedContent/VanillaContent`의 아이템·구조물 파일, `Content/XML/RecipeData.xml`(재료 칸 이름), `Content/JSON/NPCProfiles`에서 화면에 표시되는 칸만 바꿉니다 (총 384개 파일). 설치기는 원본 파일의 MD5를 확인한 뒤, 지정한 위치에 한글 문자열만 끼워 넣습니다 (`patch/kjdata/*.kjs`, 원문 미포함).
-- 표지판: `Content/SpriteSheets/prefabSpriteSheet.xnb`를 풀어 층 이름 사각형만 한글 그림으로 바꾸고 비압축 XNB로 저장합니다 (`patch/kjdata/.../prefabSpriteSheet.kjimg`에는 바꾼 사각형 픽셀만 들어 있음).
+- 표지판: `Content/SpriteSheets/prefabSpriteSheet.xnb`를 풀어 층 이름·모니터 글자 사각형만 한글 그림으로 바꾸고 비압축 XNB로 저장합니다 (`patch/kjdata/.../prefabSpriteSheet.kjimg`에는 바꾼 사각형 픽셀만 들어 있음).
 - 글꼴: `Content/Fonts/NotoSans/NotoSansArmenian-Regular.ttf` 자리에 SoL Hangul Gothic (게임이 Noto 글꼴들을 대체 글꼴로 이어 쓰는 구조를 이용).
 - 이름 입력: 설치기가 Mono.Cecil로 `Signs of Life.exe`(이름 글자 필터, 이름 칸 표시)와 `MonoGame.Framework.dll`(SDL 한글 조합 이벤트, 조합 중 백스페이스 무시, imm32로 자동 확정)을 고치고, 대화창 화자 이름 표시 함수(`DialogueBox.DisplaySpeakerName`)에 한글 이름을 넣고, 화면 문구가 들어 있는 메서드의 문자열을 한글로 바꿉니다(`installer/ExeStrings.cs`) (`installer/SolCode.cs`).
 
@@ -49,6 +51,6 @@ Steam판 **Signs of Life** (Build 26575361) 한글패치입니다.
 
 ## 감사
 - 한글 글꼴: 나눔고딕 ExtraBold (NAVER) — SIL Open Font License 1.1. 세로 기준값(줄 높이)만 고쳐 OFL 규정대로 이름을 SoL Hangul Gothic으로 바꿔 같은 라이선스로 포함
-- 엘리베이터 표지판 글자: 갈무리(Galmuri, quiple) — SIL Open Font License 1.1, 글꼴로 그린 그림만 포함
+- 엘리베이터 표지판·보급실 모니터 글자: 갈무리(Galmuri, quiple) — SIL Open Font License 1.1, 글꼴로 그린 그림만 포함
 - 배경음: "Psychedelic Blues Rock Instrumental" by nickpanek ([Pixabay](https://pixabay.com/)) — Pixabay Content License, 설치기 안에만 포함
 - 원작: [Signs of Life](https://store.steampowered.com/app/263200/) (Steam)
