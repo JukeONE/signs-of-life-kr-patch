@@ -203,6 +203,7 @@ static class Patcher
                     else if (c[0] == "REPLACE") r = DoReplace(gameDir, c, zip, record);
                     else if (c[0] == "KVADD") r = DoKvAdd(gameDir, c, record);
                     else if (c[0] == "SPLICE") r = DoSplice(gameDir, c, zip, record);
+                    else if (c[0] == "XNBRECT") r = DoXnbRect(gameDir, c, zip, record);
                     else if (c[0] == "SOLCODE") r = SolCode.Apply(gameDir, c, record);
                 }
                 catch (Exception ex) { Log("! " + c[1] + ": " + ex.Message); r = false; }
@@ -294,6 +295,64 @@ static class Patcher
         File.WriteAllBytes(path, outb);
         Log("적용: " + c[5]);
         return true;
+    }
+
+
+    // XNBRECT|파일|원본MD5|결과MD5|kjdata/파일.kjimg|설명
+    //   XNB 텍스처(LZ4 압축 가능)를 풀어 지정한 사각형 픽셀만 바꾼 뒤 비압축 XNB로 저장. .kjimg에는 바꿀 사각형 픽셀만 들어 있음
+    static bool? DoXnbRect(string gameDir, string[] c, ZipArchive zip, List<string> record)
+    {
+        var rel = Rel(c[1]); var path = Path.Combine(gameDir, rel);
+        if (!File.Exists(path)) { Log("! " + c[1] + " 없음 → 건너뜀"); return false; }
+        var h = Md5(path);
+        if (h == c[3]) { Log("이미 적용: " + c[5]); return null; }
+        if (h != c[2]) { Log("! 버전이 달라 건너뜀: " + c[5]); return false; }
+        var e = zip.GetEntry(c[4]);
+        if (e == null) throw new Exception("설치기 안에 " + c[4] + " 없음");
+        var src = File.ReadAllBytes(path);
+        byte[] body;
+        if ((src[5] & 0x40) != 0)
+        {
+            int dsz = BitConverter.ToInt32(src, 10);
+            body = Lz4Block(src, 14, src.Length - 14, dsz);
+        }
+        else { body = new byte[src.Length - 10]; Buffer.BlockCopy(src, 10, body, 0, body.Length); }
+        var p = ReadEntry(e);
+        int off = BitConverter.ToInt32(p, 0), n = BitConverter.ToInt32(p, 4), q = 8;
+        int texW = BitConverter.ToInt32(body, off - 16);
+        for (int k = 0; k < n; k++)
+        {
+            int x = BitConverter.ToInt32(p, q), y = BitConverter.ToInt32(p, q + 4), w = BitConverter.ToInt32(p, q + 8), hh = BitConverter.ToInt32(p, q + 12); q += 16;
+            for (int r = 0; r < hh; r++) { Buffer.BlockCopy(p, q, body, off + ((y + r) * texW + x) * 4, w * 4); q += w * 4; }
+        }
+        var outb = new byte[10 + body.Length];
+        Buffer.BlockCopy(src, 0, outb, 0, 5); outb[5] = (byte)(src[5] & 0x01);
+        BitConverter.GetBytes(outb.Length).CopyTo(outb, 6);
+        Buffer.BlockCopy(body, 0, outb, 10, body.Length);
+        if (Md5(outb) != c[3]) throw new Exception("결과 확인값이 맞지 않음");
+        Backup(gameDir, rel, record);
+        File.WriteAllBytes(path, outb);
+        Log("적용: " + c[5]);
+        return true;
+    }
+
+    static byte[] Lz4Block(byte[] s, int i, int len, int dsz)
+    {
+        var d = new byte[dsz]; int o = 0, end = i + len;
+        while (i < end)
+        {
+            int tok = s[i++], lit = tok >> 4;
+            if (lit == 15) { int b; do { b = s[i++]; lit += b; } while (b == 255); }
+            Buffer.BlockCopy(s, i, d, o, lit); i += lit; o += lit;
+            if (i >= end) break;
+            int ofs = s[i] | (s[i + 1] << 8); i += 2;
+            int ml = tok & 15;
+            if (ml == 15) { int b; do { b = s[i++]; ml += b; } while (b == 255); }
+            ml += 4;
+            for (int k = 0; k < ml; k++) { d[o] = d[o - ofs]; o++; }
+        }
+        if (o != dsz) throw new Exception("압축 해제 크기가 맞지 않음");
+        return d;
     }
 
     // KVADD|파일|토큰|값 — 같은 파일 줄을 모아 두었다가 한 번에 씀

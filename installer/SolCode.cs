@@ -28,7 +28,7 @@ static class SolCode
         {
             if (IsDone(dll))
             {
-                if (Has(exe, System.Text.Encoding.Unicode.GetBytes("슈타인 박사"))) { Patcher.Log("이미 적용: " + c[3]); return null; }
+                if (Has(exe, System.Text.Encoding.Unicode.GetBytes("[ 활성 효과 ]"))) { Patcher.Log("이미 적용: " + c[3]); return null; }
                 Patcher.Log("! 예전 버전 한글패치가 적용되어 있습니다. [복원] 후 다시 [설치]해 주세요.");
                 return false;
             }
@@ -55,6 +55,8 @@ static class SolCode
         var ex = ModuleDefinition.ReadModule(new MemoryStream(exeBytes), new ReaderParameters { AssemblyResolver = res, ReadingMode = ReadingMode.Immediate });
         PatchDrawName(ex, fld2);
         PatchSpeaker(ex);
+        int ns = PatchStrings(ex);
+        Patcher.Log("  화면 문구 " + ns + "곳 한글화");
         var ms2 = new MemoryStream(); ex.Write(ms2);
         ex.Dispose(); mg2.Dispose(); res.Dispose();
         GC.Collect(); GC.WaitForPendingFinalizers();
@@ -288,6 +290,36 @@ static class SolCode
             p.InsertBefore(first, next);
         }
         foreach (var i in m.Body.Instructions) i.OpCode = Long(i.OpCode);
+    }
+
+    // 실행 파일에 직접 박힌 화면 문구를 메서드 단위로 한글로 교체 (ExeStrings.cs)
+    static int PatchStrings(ModuleDefinition ex)
+    {
+        var map = new Dictionary<string, Dictionary<string, string>>();
+        var t = ExeStrings.Table;
+        for (int i = 0; i + 2 < t.Length; i += 3)
+        {
+            Dictionary<string, string> d;
+            if (!map.TryGetValue(t[i], out d)) { d = new Dictionary<string, string>(); map[t[i]] = d; }
+            d[t[i + 1]] = t[i + 2];
+        }
+        int n = 0;
+        foreach (var ty in ex.GetTypes())
+            foreach (var m in ty.Methods)
+            {
+                if (!m.HasBody) continue;
+                Dictionary<string, string> d1 = null, d2 = null;
+                map.TryGetValue(ty.Name + "::" + m.Name, out d1);
+                map.TryGetValue("*::" + m.Name, out d2);
+                if (d1 == null && d2 == null) continue;
+                foreach (var ins in m.Body.Instructions)
+                {
+                    if (ins.OpCode != OpCodes.Ldstr) continue;
+                    var s0 = (string)ins.Operand; string ko;
+                    if ((d1 != null && d1.TryGetValue(s0, out ko)) || (d2 != null && d2.TryGetValue(s0, out ko))) { ins.Operand = ko; n++; }
+                }
+            }
+        return n;
     }
 }
 

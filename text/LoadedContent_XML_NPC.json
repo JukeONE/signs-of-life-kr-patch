@@ -652,7 +652,7 @@
   "어처구니없을 만큼 오랫동안 배를 부르게 해 주는 신기한 작은 베리. 다만… 두 개는 먹지 마세요."
  ],
  "LoadedContent/VanillaContent/Items/Consumables/item_honeycomb.json": [
-  "벌집",
+  "벌집꿀",
   "육각형 밀랍 틀 속에 담긴 맛있고 달콤한 꿀. 벌집 속 꿀에는 항균 성분이 있어 상처 회복을 빠르게 해 줍니다."
  ],
  "LoadedContent/VanillaContent/Items/Consumables/item_ipecac_medicine.json": [
@@ -1360,7 +1360,7 @@
   "맨 흙에 심으면 이 단순한 씨앗이 큰 밀 줄기로 자랄 수 있습니다."
  ],
  "LoadedContent/VanillaContent/Items/Throwables/item_beehive.json": [
-  "벌집 머리",
+  "벌집",
   "벌이 가득한 벌집."
  ],
  "LoadedContent/VanillaContent/Items/Throwables/item_clay_firepot.json": [
