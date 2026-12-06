@@ -386,6 +386,7 @@ SPLICE|Content/LoadedContent/VanillaContent/Structures/structure_tech_window_squ
 SPLICE|Content/LoadedContent/VanillaContent/recipes.xml|d9a9b592124906e1fb6ed0d4eb9ef7ca|d769b99f2ac425d89dff0222ba7a62e2|kjdata/Content/LoadedContent/VanillaContent/recipes.xml.kjs|번역 recipes.xml
 SPLICE|Content/XML/RecipeData.xml|f5967fabeb49b7ed929d1bade70e0ec7|979c41d100f772a627835d82e3cc162e|kjdata/Content/XML/RecipeData.xml.kjs|번역 RecipeData.xml
 XNBRECT|Content/SpriteSheets/prefabSpriteSheet.xnb|a906c042300f17534c85b1899639cc4b|ea72388e377141b442682ed99e68a371|kjdata/Content/SpriteSheets/prefabSpriteSheet.kjimg|엘리베이터 층 표지판·보급실 모니터 한글
+XNBRECT|Content/SpriteSheets/Prefabs/supplyRoomDisplayCompiled.xnb|fc71f1b4a4537db88499ac552f090d10|4d963e73940202c4ac14221a9c0a8a78|kjdata/Content/SpriteSheets/Prefabs/supplyRoomDisplayCompiled.kjimg|보급실 진단 모니터 한글
 REPLACE|Content/Fonts/NotoSans/NotoSansArmenian-Regular.ttf|3df593ccd675969463dc1c413fbc6b95|kjdata/Content/Fonts/NotoSans/NotoSansArmenian-Regular.ttf|한글 글꼴(SoL Hangul Gothic, 나눔고딕 ExtraBold 기반)
 # exe·엔진: 이름 칸 한글 입력, 대화창 화자 이름, 실행 파일에 박힌 화면 문구 한글화
 SOLCODE|43e74af9ec1d75f7929f17f7d565b696|bc1f9c57ba51c79427852eb3f840c31d|한글 이름 입력·화자 이름·화면 문구
