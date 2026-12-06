@@ -55,6 +55,7 @@ static class SolCode
         var ex = ModuleDefinition.ReadModule(new MemoryStream(exeBytes), new ReaderParameters { AssemblyResolver = res, ReadingMode = ReadingMode.Immediate });
         PatchDrawName(ex, fld2);
         PatchSpeaker(ex);
+        PatchIntroFont(ex);
         int ns = PatchStrings(ex);
         Patcher.Log("  화면 문구 " + ns + "곳 한글화");
         var ms2 = new MemoryStream(); ex.Write(ms2);
@@ -270,6 +271,32 @@ static class SolCode
     }
 
     // DialogueBox.DisplaySpeakerName: 코드에 박힌 화자 이름을 한글로 표시 (내부 비교용 값은 그대로)
+    // 인트로 컷신 자막 글꼴을 20 → 30 크기로 키움
+    static void PatchIntroFont(ModuleDefinition ex)
+    {
+        var ch = ex.GetType("SignsOfLife.ContentHandler");
+        var load = ch.Methods.First(x => x.Name == "HackyLoadFonts");
+        var fs = (FieldReference)load.Body.Instructions.First(i => i.OpCode == OpCodes.Ldsfld && ((FieldReference)i.Operand).Name == "RussoOneFontSystem").Operand;
+        var gf = (MethodReference)load.Body.Instructions.First(i => i.OpCode == OpCodes.Callvirt && ((MethodReference)i.Operand).Name == "GetFont").Operand;
+        var m = ex.GetType("SignsOfLife.Cutscenes.CS_HephaestusIntro").Methods.First(x => x.Name == "DrawScreenOver");
+        var med = m.Body.Instructions.First(i => i.OpCode == OpCodes.Call && ((MethodReference)i.Operand).Name == "get_SpriteFontMedium");
+        var p = m.Body.GetILProcessor();
+        var after = med.Next;
+        var useSys = p.Create(OpCodes.Ldc_I4, 30);
+        // RussoOneFontSystem이 있으면 GetFont(30), 없으면 원래 Medium 글꼴
+        var head = p.Create(OpCodes.Ldsfld, fs);
+        foreach (var i in m.Body.Instructions) if (i.Operand == med) i.Operand = head;
+        p.InsertBefore(med, head);
+        p.InsertBefore(med, p.Create(OpCodes.Dup));
+        p.InsertBefore(med, p.Create(OpCodes.Brtrue, useSys));
+        p.InsertBefore(med, p.Create(OpCodes.Pop));
+        p.InsertAfter(med, p.Create(OpCodes.Br, after));
+        var br = med.Next;
+        p.InsertAfter(br, useSys);
+        p.InsertAfter(useSys, p.Create(OpCodes.Callvirt, gf));
+        foreach (var i in m.Body.Instructions) i.OpCode = Long(i.OpCode);
+    }
+
     static void PatchSpeaker(ModuleDefinition ex)
     {
         var box = ex.GetType("SignsOfLife.Dialogue.DialogueBox");
